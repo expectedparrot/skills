@@ -1,3 +1,0 @@
-| question_name   | question_text                                                                                                                                               | question_options                                           | question_type   |
-|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|-----------------|
-| q1              | A hardware store has been selling snow shovels for $15. The morning after a large snowstorm, the store raises the price to $20. Please rate this action as: | ['Completely fair', 'Acceptable', 'Unfair', 'Very unfair'] | multiple_choice |
