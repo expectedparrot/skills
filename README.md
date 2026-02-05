@@ -48,6 +48,4 @@ skills/
 │   └── skills/           # Claude Code skills directory
 │       ├── edsl-agent-*/  # Agent-related skills
 │       └── edsl-*/        # Survey-related skills
-├── agents/skills/         # Original agent skills (reference)
-└── surveys/skills/        # Original survey skills (reference)
 ```
