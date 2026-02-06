@@ -1,26 +1,18 @@
 ---
-name: edsl-design-survey
+name: create-study
 description: Design complete surveys from free text requirements - generates a Python script with Survey, ScenarioList, and AgentList definitions
 allowed-tools: Read, Glob, Skill, AskUserQuestion, Write
-user-invocable: true
-arguments: Free text description of the survey you want to create
+arguments: research_question
 ---
 
-# Design Survey
+# Design Study
 
-This skill generates a Python script with EDSL objects (Survey, ScenarioList, AgentList) based on a free text description of what the user wants.
+This skill generates a Python script with EDSL objects (Survey, ScenarioList, AgentList) based on a free text description of what the user wants the study to accomplish.
 
-**Important**: This skill ONLY generates code. It does NOT run any analysis or execute the survey.
-
-## Usage
-
-```
-/edsl-design-survey <free text description of the survey>
-```
 
 Example:
 ```
-/edsl-design-survey I want to survey people about their food preferences across 5 cuisines with follow-up questions based on their top choice
+/create-study Do LLMs exibit anchoring bias?
 ```
 
 ## Workflow

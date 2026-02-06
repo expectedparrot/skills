@@ -1,0 +1,14 @@
+flowchart TD
+    Start(("Start"))
+    weight_q["
+weight_q
+Type: numerical
+How much do you weigh?"]
+    EndOfSurvey(("End"))
+    Start --> weight_q
+    weight_q --> EndOfSurvey
+    %% Styling
+    classDef question fill:#e3f2fd,stroke:#1976d2,stroke-width:2px
+    classDef startEnd fill:#e8f5e9,stroke:#388e3c,stroke-width:3px,font-weight:bold
+    class Start,EndOfSurvey startEnd
+    class weight_q question

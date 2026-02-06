@@ -1,19 +1,12 @@
 ---
-name: edsl-agent-create-agent-list
-description: Create AgentLists from CSV files, Excel files, dictionaries, DataFrames, lists of agents, or by generating agents (e.g., from web searches, descriptions, or programmatic generation)
+name: create-agent-list
+description: Create AgentLists from web searches, descriptions, local files, or programmatic generation
 allowed-tools: Read, Glob, Bash(python:*), WebSearch, WebFetch, AskUserQuestion
+user-invocable: true
+arguments: agent_list_description
 ---
 
 # Creating AgentLists
-
-## Important: Ask User for Output Preference
-
-After gathering the agent data, ALWAYS use AskUserQuestion to ask the user how they want the result delivered:
-
-- **Python script**: Write a `.py` file they can import/run
-- **JSON file**: Save the AgentList to a `.json` or `.json.gz` file using `agents.save("filename")`
-- **Show code only**: Display the code in the chat without creating files
-- **Interactive**: Return the AgentList object for immediate use in a session
 
 ## Generating Agents
 
@@ -117,3 +110,38 @@ agents = AgentList([
 | Excel file | `AgentList.from_source("file.xlsx", sheet_name="Sheet1")` |
 | Dictionary | `AgentList.from_source({"col": [1, 2, 3]})` |
 | DataFrame | `AgentList.from_source(df)` |
+
+
+## Saving 
+
+You will create a Python file with a descriptive name e.g., 'occupation_agent_list.py'
+Whatever the name of your agent list, you will also save it as local JSON file:
+```python
+import os
+agent_list_name = os.path.splitext(os.path.basename(__file__))[0]
+agent.save(survey_name)
+```
+
+You can also ask the user if they want to push that agent list to coop (Expected Parrot's servers).
+
+Use `AskUserQuestion` to ask the user:
+- "Should we push this agent list to Expected Parrot?"
+- Options: Yes / No
+
+If they answer 'Yes' ask them for the visibility setting with `AskUserQuestion`: 
+- "What visibility setting?
+- Options: "public", "private", "unlisted"
+
+Only proceed after receiving a response.
+
+The description should be a short paragraph you write.
+The alias should be a valid URL slug e.g., 'exit-interview' 
+
+```python
+agent_list.push(
+    visibility = "unlisted", 
+    description = "<paragraph description of the survey>", 
+    alias = "<valid url slug>"
+)
+```
+After pushing, you should print the results so the user can see them. If there is any error in pushing from your parameters, update the names.

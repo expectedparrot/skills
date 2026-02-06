@@ -1,19 +1,25 @@
 ---
-name: edsl-create-survey
+name: create-survey
 description: Create Surveys from questions, QSF files, or programmatically with branching logic
 allowed-tools: Read, Glob, Bash(python:*), AskUserQuestion
+user-invocable: true
+arguments: survey_description
 ---
 
 # Creating Surveys
 
-## Important: Ask User for Output Preference
+You will create a survey in EDSL. 
 
-After creating the survey, ALWAYS use AskUserQuestion to ask the user how they want the result delivered:
+## Input Parameter
 
-- **Python script**: Write a `.py` file they can import/run
-- **JSON file**: Save the Survey to a `.json` or `.json.gz` file using `survey.save("filename")`
-- **Show code only**: Display the code in the chat without creating files
-- **Interactive**: Return the Survey object for immediate use in a session
+When this skill is invoked, you will receive a **survey_description** string that explains the purpose and context of the survey. Use this description to:
+
+1. Determine the appropriate questions to include
+2. Choose suitable question types (free text, multiple choice, scale, etc.)
+3. Structure the survey flow logically
+4. Name the output file descriptively based on the survey's purpose
+
+If no description is provided, ask the user: "What is the survey for? Please describe its purpose and any specific topics or questions you'd like to include." 
 
 ## Basic Survey Creation
 
@@ -85,22 +91,16 @@ survey = survey.add_instruction(
 )
 ```
 
-## From Qualtrics QSF Files
-
-```python
-from edsl import Survey
-
-# Import from QSF file
-survey = Survey.from_qsf("qualtrics_export.qsf")
-
-# The survey will contain converted questions with:
-# - Question names from DataExportTag or QID
-# - Options for multiple choice questions
-# - Proper question types (QuestionMultipleChoice, QuestionFreeText, etc.)
-```
-
 ## Question Types Available
 
+To see the question types available, use 
+
+```python
+from edsl import Question 
+Question.available()
+```
+
+You can import them like so: 
 ```python
 from edsl import (
     QuestionFreeText,        # Open-ended text response
@@ -141,8 +141,18 @@ Survey methods can be chained since each returns a new Survey:
 survey = (Survey([q1, q2, q3])
     .add_rule("q1", "{{ q1.answer }} == 'skip'", "q3")
     .add_skip_rule("q2", "{{ q1.answer }} == 'skip'")
-    .set_full_memory_mode()
     .add_question(q4))
+
+```
+
+
+## Saving 
+You will create a Python file with a descriptive name e.g., 'exit_interview.py'
+Whatever the name of your survey, you will also save it as local JSON file:
+```python
+import os
+survey_name = os.path.splitext(os.path.basename(__file__))[0]
+survey.save(survey_name)
 ```
 
 ## Quick Reference
@@ -152,7 +162,6 @@ survey = (Survey([q1, q2, q3])
 | Create survey | `Survey([q1, q2, q3])` |
 | Add question | `survey.add_question(q, index=None)` |
 | Add instruction | `survey.add_instruction(inst, index=0)` |
-| From QSF | `Survey.from_qsf("file.qsf")` |
 | Get question | `survey.get("question_name")` |
 | List questions | `survey.questions` |
 | Question names | `survey.question_names` |

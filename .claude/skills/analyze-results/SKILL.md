@@ -1,5 +1,5 @@
 ---
-name: edsl-analyze-results
+name: analyze-results
 description: Analyze EDSL Results objects - load by UUID or file path, export survey documentation, and generate analysis reports
 allowed-tools: Read, Glob, Bash(python:*), Bash(pandoc *), Write, AskUserQuestion
 user-invocable: true
@@ -24,6 +24,9 @@ Examples:
 
 After loading the results, the skill will ask you to choose an analysis focus (full analysis, summary statistics, cross-tabulation, or a specific custom focus).
 
+**IMPORTANT:** Always ask this question, even if the user provided a query with the UUID. The question helps clarify what type of analysis they want. If they select "Specific focus", follow up to get their specific question or hypothesis.
+
+
 ## Workflow
 
 ### 1. Parse the Input
@@ -46,7 +49,7 @@ results = Results.pull("123e4567-e89b-12d3-a456-426614174000")
 results = Results.load("path/to/results")  # .json.gz extension optional
 ```
 
-### 3. Create Output Directory
+### 3. Create Output Directory and Ask about Report Focus
 
 Create a directory for the analysis outputs using sequential numbering:
 
@@ -67,6 +70,14 @@ for d in existing:
 next_num = max(existing_nums, default=0) + 1
 output_dir = f"./analysis_{next_num}"
 os.makedirs(output_dir, exist_ok=True)
+```
+
+**always** use AskUserQuestion to ask about the analysis focus. 
+This ensures the report is tailored to the user's needs. It's a free text question:
+
+```
+Question: "What would you like me to focus on in the analysis?"
+Header: "Focus"
 ```
 
 ### 4. Export Documentation Files
@@ -125,23 +136,7 @@ scenario_cols = [c for c in df.columns if c.startswith('scenario.')]
 print(f"Scenario columns: {scenario_cols}")
 ```
 
-### 6. Ask About Analysis Focus
-
-After loading the data and exploring its structure, **always** use AskUserQuestion to ask about the analysis focus. This ensures the report is tailored to the user's needs:
-
-```
-Question: "What would you like me to focus on in the analysis?"
-Header: "Focus"
-Options:
-  1. "Full analysis (Recommended)" - "Comprehensive analysis covering all questions, response distributions, and key findings"
-  2. "Summary statistics" - "Basic descriptive statistics and response distributions only"
-  3. "Cross-tabulation" - "Focus on relationships between variables (scenarios × responses, traits × responses)"
-  4. "Specific focus" - "I have a particular question or hypothesis to investigate"
-```
-
-**IMPORTANT:** Always ask this question, even if the user provided a query with the UUID. The question helps clarify what type of analysis they want. If they select "Specific focus", follow up to get their specific question or hypothesis.
-
-### 7. Generate Analysis Report
+### 6. Generate Analysis Report
 
 Create a comprehensive `report.md` with:
 
@@ -227,7 +222,7 @@ for col in answer_cols:
     report += "[Interpretation of this question's results]\n\n"
 ```
 
-### 8. Save All Outputs
+### 7. Save All Outputs
 
 Ensure all files are saved to the output directory:
 
@@ -242,7 +237,7 @@ output_dir/
 └── analysis.py        # Optional: reproducible analysis script
 ```
 
-### 9. Generate HTML Report with Pandoc
+### 8. Generate HTML Report with Pandoc
 
 After saving `report.md`, convert it to a styled HTML report using pandoc:
 
@@ -446,6 +441,12 @@ print(f"  - report.md")
 print(f"  - report.html")
 ```
 
+9. Ask about PowerPoint 
+
+Use the `AskUserQuestion` if they'd like a PPTX slideshow as well. If they say yes, create a PPTX file for them based on the `report.md` 
+- Question: Would you like a Power Point version of the results?
+-Options: Yes/No
+
 ## Output Files
 
 | File | Description |
@@ -457,6 +458,10 @@ print(f"  - report.html")
 | `report.html` | Styled HTML report (via pandoc with Expected Parrot CSS) |
 | `*.png` | Charts and visualizations referenced in the report |
 | `analysis.py` | (Optional) Reproducible Python script for the analysis |
+
+## Output options
+
+
 
 ## Tips
 

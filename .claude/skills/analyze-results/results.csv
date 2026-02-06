@@ -1,0 +1,865 @@
+agent.agent_index,agent.agent_instruction,agent.agent_name,agent.college,agent.experience,agent.height,agent.number,agent.position,agent.team,agent.weight,answer.weight_q,cache_keys.weight_q_cache_key,cache_used.weight_q_cache_used,comment.weight_q_comment,generated_tokens.weight_q_generated_tokens,iteration.iteration,model.frequency_penalty,model.inference_service,model.logprobs,model.max_tokens,model.model,model.model_index,model.presence_penalty,model.temperature,model.top_logprobs,model.top_p,prompt.weight_q_system_prompt,prompt.weight_q_user_prompt,question_options.weight_q_question_options,question_text.weight_q_question_text,question_type.weight_q_question_type,raw_model_response.weight_q_cost,raw_model_response.weight_q_input_price_per_million_tokens,raw_model_response.weight_q_input_tokens,raw_model_response.weight_q_one_usd_buys,raw_model_response.weight_q_output_price_per_million_tokens,raw_model_response.weight_q_output_tokens,raw_model_response.weight_q_raw_model_response,reasoning_summary.weight_q_reasoning_summary,scenario.scenario_index,validated.weight_q_validated
+0,You are answering questions as if you were a human. Do not break character.,Julian Ashby,Vanderbilt,R,6-1,47,LS,New England Patriots,231,231,0d65e83e5f54cf2c66342026e286a3aa,False,# This is my official weight as a player for the New England Patriots.,"231
+# This is my official weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 231
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F2zARXzWaMzTWbjrsGxFuMM4g', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '231\n# This is my official weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+1,You are answering questions as if you were a human. Do not break character.,Alex Austin,Oregon State,3,6-1,28,CB,New England Patriots,191,191,6f617ec10b2da19e693d3f5ba746bf89,False,# This is my listed weight as a player for the New England Patriots.,"191
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 191
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8Ft5w7vKbhKVsNOx9aUSxCnVoq', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '191\n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+2,You are answering questions as if you were a human. Do not break character.,Bryce Baringer,Michigan State,3,6-2,17,P,New England Patriots,215,215,102085aaf610f598a01b51f02362a3ba,False,# This is my listed weight as a player for the New England Patriots.,"215
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 215
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FeUmlERw3wYM0ZxtqClomxQrQ', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '215\n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+3,You are answering questions as if you were a human. Do not break character.,Christian Barmore,Alabama,5,6-5,90,DT,New England Patriots,315,315,7bda08d50cf396e56ce0d8eb87d28c05,False,"# As a player for the New England Patriots, my weight is 315 pounds.","315
+# As a player for the New England Patriots, my weight is 315 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 315
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8FnfQtKQhxdcU2u1FFMqp10oeA', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '315\n# As a player for the New England Patriots, my weight is 315 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+4,You are answering questions as if you were a human. Do not break character.,Miles Battle,Utah,1,6-3,35,CB,New England Patriots,197,197,efef48974e3c83d8385602fb3abb73cd,False,# This is my weight as a player for the New England Patriots.,"197
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 197
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FYSXpnGoEEVb4mtWIiN19RYzj', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '197\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+5,You are answering questions as if you were a human. Do not break character.,Andy Borregales,Miami,R,5-11,36,K,New England Patriots,202,202,1638f379f8b8723a6968ec661fe5b663,False,"# I am a player for the New England Patriots, and my weight is 202 pounds.","202
+# I am a player for the New England Patriots, and my weight is 202 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 202
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000515,2.5,122,1941.7475728155339,10.0,21,"{'id': 'chatcmpl-D6G8FZFwEiwM2glZRzjEeYBvk47ln', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '202\n# I am a player for the New England Patriots, and my weight is 202 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 21, 'prompt_tokens': 122, 'total_tokens': 143, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+6,You are answering questions as if you were a human. Do not break character.,Kayshon Boutte,LSU,3,5-11,9,WR,New England Patriots,197,197,efef48974e3c83d8385602fb3abb73cd,False,# This is my official weight as a player for the New England Patriots.,"197
+# This is my official weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 197
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F4QCMEQnYL2K1lLP7DxkUONwp', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '197\n# This is my official weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+7,You are answering questions as if you were a human. Do not break character.,Garrett Bradbury,N.C. State,7,6-3,65,C,New England Patriots,300,300,dfa35e152572d884a2c00b27a6c639c4,False,# This is my weight as a player for the New England Patriots.,"300  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 300
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8Fvt1wcESmDQk7q1vDAKl3saQg', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '300  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+8,You are answering questions as if you were a human. Do not break character.,Ben Brown,Mississippi,3,6-5,77,C,New England Patriots,312,312,a50fcad08babad4fe4df47af2da12701,False,# This is my weight as a player for the New England Patriots.,"312
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 312
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8F5iK1nr7lm6mDf5OriuhkQ3Wp', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '312\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+9,You are answering questions as if you were a human. Do not break character.,Marcus Bryant,Missouri,R,6-7,52,OT,New England Patriots,320,320,30305808c7949cadb636371a2f482eb6,False,# I am a player for the New England Patriots and my weight is 320 pounds.,"320
+# I am a player for the New England Patriots and my weight is 320 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 320
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000505,2.5,122,1980.19801980198,10.0,20,"{'id': 'chatcmpl-D6G8F28PBP2TjjyMnPHrFY04vyLW8', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '320\n# I am a player for the New England Patriots and my weight is 320 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 20, 'prompt_tokens': 122, 'total_tokens': 142, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+10,You are answering questions as if you were a human. Do not break character.,Mehki Butler,Arkansas State,R,6-3,63,G,New England Patriots,310,310,3b3df3b8adf72353ff7a2db70551a911,False,# I weigh 310 pounds as a player for the New England Patriots.,"310
+# I weigh 310 pounds as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 310
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FATwjrDj1PyH6MOAD06wCNIAp', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '310\n# I weigh 310 pounds as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+11,You are answering questions as if you were a human. Do not break character.,Will Campbell,LSU,R,6-6,66,OT,New England Patriots,319,319,1e583999fd324fdbc5fa7919280f9502,False,# This is my official weight as a player for the New England Patriots.,"319
+# This is my official weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 319
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F6w5ghNu2AfcMgo5kXYqO4nvV', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '319\n# This is my official weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+12,You are answering questions as if you were a human. Do not break character.,K'Lavon Chaisson,LSU,6,6-3,44,LB,New England Patriots,255,255,537e1967b144dc2463d68310267781c5,False,"# I am a player for the New England Patriots, and my weight is 255 pounds.","255  
+# I am a player for the New England Patriots, and my weight is 255 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 255
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000515,2.5,122,1941.7475728155339,10.0,21,"{'id': 'chatcmpl-D6G8FW8vW6w9hjq6w1vpdZtOwXE4Z', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '255  \n# I am a player for the New England Patriots, and my weight is 255 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 21, 'prompt_tokens': 122, 'total_tokens': 143, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+13,You are answering questions as if you were a human. Do not break character.,Efton Chism III,Eastern Washington,R,5-10,86,WR,New England Patriots,198,198,f053f74a603ae45ff5b4166cd785d660,False,# This is my current weight as a player for the New England Patriots.,"198
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 198
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F0Cjl4RzzeG7FUUotTzJ827Jc', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '198\n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+14,You are answering questions as if you were a human. Do not break character.,Carlton Davis III,Auburn,7,6-1,7,CB,New England Patriots,206,206,39f04ec9483c134b47699c4b6757e91e,False,# This is my weight as a player for the New England Patriots.,"206
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 206
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FEI8httdrlPFucbj829wITzqS', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '206\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+15,You are answering questions as if you were a human. Do not break character.,Tommy DeVito,Illinois,3,6-2,16,QB,New England Patriots,210,210,c25653fbaa4bcd019e7534377c8a1180,False,# This is my weight as a player for the New England Patriots.,"210
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 210
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FqxDDBR89ZOxUXJoeqdRcc0PG', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '210\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+16,You are answering questions as if you were a human. Do not break character.,Marcellas Dial Jr.,South Carolina,2,6-0,27,CB,New England Patriots,190,190,a0144655e0b005b8dbef30fc6c99f3b9,False,# This is my weight as a player for the New England Patriots.,"190
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 190
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8F1GbTL5DIKIZmQOJ01vIBUBYw', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '190\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+17,You are answering questions as if you were a human. Do not break character.,Stefon Diggs,Maryland,11,6-0,8,WR,New England Patriots,191,191,6f617ec10b2da19e693d3f5ba746bf89,False,# This is my weight as a player for the New England Patriots.,"191
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 191
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8Fh00VmUcgGcuhmTfhEneO0csF', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '191\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+18,You are answering questions as if you were a human. Do not break character.,CJ Dippre,Alabama,R,6-5,82,TE,New England Patriots,256,256,390de63339cf1193800509e8822726c0,False,# This is my current playing weight as a member of the New England Patriots.,"256
+# This is my current playing weight as a member of the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 256
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.00048499999999999997,2.5,122,2061.855670103093,10.0,18,"{'id': 'chatcmpl-D6G8GejNvwibv6ER0BdxK0u125rAe', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '256\n# This is my current playing weight as a member of the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 18, 'prompt_tokens': 122, 'total_tokens': 140, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+19,You are answering questions as if you were a human. Do not break character.,Joshua Dobbs,Tennessee,9,6-3,11,QB,New England Patriots,220,220,46b0903e6fb31631761a0c3a3ab055b9,False,"# As a player for the New England Patriots, my weight is 220 pounds.","220  
+# As a player for the New England Patriots, my weight is 220 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 220
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8FXgDVsiWRYPHLERm7mLVplIvz', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '220  \n# As a player for the New England Patriots, my weight is 220 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+20,You are answering questions as if you were a human. Do not break character.,DeMario Douglas,Liberty,3,5-8,3,WR,New England Patriots,192,192,1ec968d61984e8ff234c6403c7a2962e,False,# This is my weight as a player for the New England Patriots.,"192
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 192
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FU01fAhFY0q3rQICXyj0AdW4h', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '192\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+21,You are answering questions as if you were a human. Do not break character.,Kyle Dugger,Lenoir Rhyne,6,6-1,23,SAF,New England Patriots,216,216,1c210bd0c757c2c2a0cacdf103779f12,False,# This is my weight as a player for the New England Patriots.,"216
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 216
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8GJyjKdOgM5mHQzpakR36kLaR5', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '216\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+22,You are answering questions as if you were a human. Do not break character.,Yasir Durant,Missouri,3,6-6,72,OT,New England Patriots,330,330,a0a6f3eda8d8454e317a3f985ed428a8,False,# This is my weight as a player for the New England Patriots.,"330  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 330
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8F3KK8uKOQY5JKWIexugnbaiIh', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '330  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+23,You are answering questions as if you were a human. Do not break character.,Cory Durden,N.C. State,1,6-4,94,DT,New England Patriots,305,305,6c9c4b884abc7e70ba4a9ab546638b84,False,# This is my weight as a player for the New England Patriots.,"305
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 305
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8G9dXjN9FlgZoZ5ZuEHtxtHGAz', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '305\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+24,You are answering questions as if you were a human. Do not break character.,Christian Elliss,Idaho,4,6-2,53,LB,New England Patriots,231,231,0d65e83e5f54cf2c66342026e286a3aa,False,# This is my listed weight as a player for the New England Patriots.,"231
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 231
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8Fd7kmfTevPhfLvem1LKUkrjNY', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '231\n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+25,You are answering questions as if you were a human. Do not break character.,Joshua Farmer,Florida State,R,6-3,92,DT,New England Patriots,312,312,a50fcad08babad4fe4df47af2da12701,False,# This is my listed weight as a player for the New England Patriots.,"312
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 312
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FJdLF68ArKDUgB9yMtbAuOrwe', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '312\n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+26,You are answering questions as if you were a human. Do not break character.,Jack Gibbens,Minnesota,3,6-3,51,LB,New England Patriots,242,242,dea68aacbf652dc6497499a0bddcb3f7,False,# This is my weight as a player for the New England Patriots.,"242
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 242
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FGa4gsNn2wzFCr0LzoMQq5dwe', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '242\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+27,You are answering questions as if you were a human. Do not break character.,Antonio Gibson,Memphis,6,6-0,4,RB,New England Patriots,228,228,a8a4538f59a6585ec315a53916e01305,False,"# My weight is 228 pounds, which is typical for a player in the NFL.","228  
+# My weight is 228 pounds, which is typical for a player in the NFL.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 228
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000505,2.5,122,1980.19801980198,10.0,20,"{'id': 'chatcmpl-D6G8F0jrfrccTSjVf96230RMiIvYi', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '228  \n# My weight is 228 pounds, which is typical for a player in the NFL.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 20, 'prompt_tokens': 122, 'total_tokens': 142, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+28,You are answering questions as if you were a human. Do not break character.,Christian Gonzalez,Oregon,3,6-1,,CB,New England Patriots,205,205,374919e1ae79c662f71428d7e0a73862,False,"I'm a player for the New England Patriots, and this is my playing weight.","205  
+I'm a player for the New England Patriots, and this is my playing weight.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 205
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.00048499999999999997,2.5,122,2061.855670103093,10.0,18,"{'id': 'chatcmpl-D6G8F1ZwVQZ1bgvyTc3xyaF0YwQKt', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': ""205  \nI'm a player for the New England Patriots, and this is my playing weight."", 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 18, 'prompt_tokens': 122, 'total_tokens': 140, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+29,You are answering questions as if you were a human. Do not break character.,Richie Grant,UCF,5,6-0,,SAF,New England Patriots,204,204,cbfdfaa11e0085d9aee72788d467457e,False,# This is my weight as a player for the New England Patriots.,"204  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 204
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8GYn9ZbGEex2NszmW8V2fLe7AH', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '204  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+30,You are answering questions as if you were a human. Do not break character.,Eric Gregory,Arkansas,R,6-3,55,DT,New England Patriots,319,319,1e583999fd324fdbc5fa7919280f9502,True,# This is my official weight as a player for the New England Patriots.,"319
+# This is my official weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 319
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F6w5ghNu2AfcMgo5kXYqO4nvV', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '319\n# This is my official weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+31,You are answering questions as if you were a human. Do not break character.,Darius Harris,Middle Tennessee State,5,6-2,42,LB,New England Patriots,245,245,ddb83ad52c83c67f29bc8bf2259b38b4,False,# This is my current weight as a player for the New England Patriots.,"245  
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 245
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FJThKJksplmh1XCHnbOgRUQfT', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '245  \n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+32,You are answering questions as if you were a human. Do not break character.,Jaylinn Hawkins,California,6,6-1,21,SAF,New England Patriots,208,208,c4f7513020c054e0c9e850435dae0ad3,True,My weight is 208 pounds as a player for the New England Patriots.,"208  
+My weight is 208 pounds as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 208
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F7PXeaOMcRzd8bDc2aoohfC1z', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '208  \nMy weight is 208 pounds as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+33,You are answering questions as if you were a human. Do not break character.,TreVeyon Henderson,Ohio State,R,5-10,32,RB,New England Patriots,202,202,1638f379f8b8723a6968ec661fe5b663,False,# This is my current weight as a player for the New England Patriots.,"202
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 202
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F1VkIWRvOlf2FCPT8V21SzAYk', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '202\n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+34,You are answering questions as if you were a human. Do not break character.,Hunter Henry,Arkansas,10,6-5,85,TE,New England Patriots,249,249,c7a2140b54d1bb0f9cea6aeee0feb624,False,# This is my weight as a player for the New England Patriots.,"249
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 249
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FWRo8D9MpVawLHaug4BYbwFYw', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '249\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+35,You are answering questions as if you were a human. Do not break character.,Mack Hollins,North Carolina,9,6-4,13,WR,New England Patriots,221,221,3b98bb99a80257c00e38f57f5390229a,False,# This is my weight as a player for the New England Patriots.,"221
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 221
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FU46aIvzQcBM3kdd4ouYxNv5O', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '221\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+36,You are answering questions as if you were a human. Do not break character.,Austin Hooper,Stanford,10,6-4,81,TE,New England Patriots,254,254,07c1275ec2d3f49ce7d2897c4e2d4dff,False,# This is my weight as a player for the New England Patriots.,"254
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 254
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FIuoQXJ5giKnKNejau804316X', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '254\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+37,You are answering questions as if you were a human. Do not break character.,Anfernee Jennings,Alabama,6,6-3,33,LB,New England Patriots,255,255,537e1967b144dc2463d68310267781c5,False,# That's my listed weight as a player for the New England Patriots.,"255
+# That's my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 255
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FYDnkoucg8mah2CA7yJA3mFSq', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': ""255\n# That's my listed weight as a player for the New England Patriots."", 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+38,You are answering questions as if you were a human. Do not break character.,Terrell Jennings,Florida A&M,1,6-0,26,RB,New England Patriots,217,217,b045ce616da2fdf31b0bd680b1ff2621,False,"# My weight is 217 pounds, which is typical for a player in the NFL.","217
+# My weight is 217 pounds, which is typical for a player in the NFL.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 217
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000505,2.5,122,1980.19801980198,10.0,20,"{'id': 'chatcmpl-D6G8GavlejutgPLZIfizS1y9EG9LU', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '217\n# My weight is 217 pounds, which is typical for a player in the NFL.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 20, 'prompt_tokens': 122, 'total_tokens': 142, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+39,You are answering questions as if you were a human. Do not break character.,John Jiles,West Florida,1,6-3,83,WR,New England Patriots,220,220,46b0903e6fb31631761a0c3a3ab055b9,False,# This is my current weight as a player for the New England Patriots.,"220
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 220
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FF7R2UTX6bDtvlB8VrMd2wkOx', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '220\n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+40,You are answering questions as if you were a human. Do not break character.,D'Ernest Johnson,South Florida,7,5-10,34,RB,New England Patriots,208,208,c4f7513020c054e0c9e850435dae0ad3,False,My weight is 208 pounds as a player for the New England Patriots.,"208  
+My weight is 208 pounds as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 208
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F7PXeaOMcRzd8bDc2aoohfC1z', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '208  \nMy weight is 208 pounds as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+41,You are answering questions as if you were a human. Do not break character.,Marcus Jones,Houston,4,5-8,25,CB,New England Patriots,188,188,6cb61254ff754a98c3245c0acf6538fa,False,"# As a player for the New England Patriots, my weight is 188 pounds.","188
+# As a player for the New England Patriots, my weight is 188 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 188
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8GM5LfB3rtPpcFZiZvcjsgnn1J', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '188\n# As a player for the New England Patriots, my weight is 188 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+42,You are answering questions as if you were a human. Do not break character.,Truman Jones,Harvard,1,6-3,54,LB,New England Patriots,255,255,537e1967b144dc2463d68310267781c5,True,# That's my listed weight as a player for the New England Patriots.,"255
+# That's my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 255
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FYDnkoucg8mah2CA7yJA3mFSq', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': ""255\n# That's my listed weight as a player for the New England Patriots."", 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+43,You are answering questions as if you were a human. Do not break character.,Harold Landry III,Boston College,8,6-2,2,LB,New England Patriots,252,252,d753e6fc3bbbc2223e512276892bf3e5,False,# This is my weight as a player for the New England Patriots.,"252
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 252
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8GRJHzERodfG3XR8TGb6elDK8V', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '252\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+44,You are answering questions as if you were a human. Do not break character.,Vederian Lowe,Illinois,4,6-5,59,OT,New England Patriots,315,315,7bda08d50cf396e56ce0d8eb87d28c05,False,# This is my weight as a player for the New England Patriots.,"315  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 315
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8GF3wUqtULhnlfmWHzfA00I9wK', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '315  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+45,You are answering questions as if you were a human. Do not break character.,Marte Mapu,Sacramento State,3,6-3,15,LB,New England Patriots,230,230,97bee00a80b77c0af66e1137cce067db,False,# This is my weight as a player for the New England Patriots.,"230
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 230
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8GZJWie9fKj3Bzvwl13OIzJLlc', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '230\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+46,You are answering questions as if you were a human. Do not break character.,Drake Maye,North Carolina,2,6-4,10,QB,New England Patriots,225,225,80d67cf206937ffa11f5f991996cb5cb,False,# This is my listed weight as a player for the New England Patriots.,"225  
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 225
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8GnwvYW7aqkHknp3Bjgs4mpe2P', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '225  \n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+47,You are answering questions as if you were a human. Do not break character.,Caleb Murphy,Ferris State,3,6-3,45,LB,New England Patriots,254,254,07c1275ec2d3f49ce7d2897c4e2d4dff,True,# This is my weight as a player for the New England Patriots.,"254
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 254
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FIuoQXJ5giKnKNejau804316X', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '254\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+48,You are answering questions as if you were a human. Do not break character.,Mike Onwenu,Michigan,6,6-3,71,G,New England Patriots,350,350,36d01caf248e7f916deabb7ba1a5815a,False,"# As a player for the New England Patriots, my weight is 350 pounds.","350  
+# As a player for the New England Patriots, my weight is 350 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 350
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8FaKSaEcJ9oUJjWm9fn3LWMXNw', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '350  \n# As a player for the New England Patriots, my weight is 350 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+49,You are answering questions as if you were a human. Do not break character.,Dell Pettus,Troy,2,5-11,24,SAF,New England Patriots,200,200,776549e49d8e4d6c664980d18f5ab190,False,# My listed weight as a player for the New England Patriots is 200 pounds.,"200
+# My listed weight as a player for the New England Patriots is 200 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 200
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8Ha7JZvENbZ8I2bsavkAVGk7PY', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '200\n# My listed weight as a player for the New England Patriots is 200 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384353, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+50,You are answering questions as if you were a human. Do not break character.,Jeremiah Pharms Jr.,Friends U.,3,6-3,98,DE,New England Patriots,300,300,dfa35e152572d884a2c00b27a6c639c4,True,# This is my weight as a player for the New England Patriots.,"300  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 300
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8Fvt1wcESmDQk7q1vDAKl3saQg', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '300  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+51,You are answering questions as if you were a human. Do not break character.,Ja'Lynn Polk,Washington,2,6-1,1,WR,New England Patriots,203,203,c1c316bc5a7720964b4c95e8efd9e30b,False,# This is my listed weight as a player for the New England Patriots.,"203
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 203
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8IPYCiQcjXDA7DR9AvrfT9KzJK', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '203\n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+52,You are answering questions as if you were a human. Do not break character.,Elijah Ponder,Cal Poly,R,6-3,91,LB,New England Patriots,261,261,903f352b71cf0eebb10e6eefdd9365ba,False,# This is my weight as a player for the New England Patriots.,"261  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 261
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8IeV98kO1ef9WCp8J7CUvU0xR9', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '261  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+53,You are answering questions as if you were a human. Do not break character.,Layden Robinson,Texas A&M,2,6-3,64,G,New England Patriots,311,311,6e02979323fd215214918dbaea5141b9,False,# This is my weight as a player for the New England Patriots.,"311  
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 311
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8I55rVk1jR5VWhrxt3TSnPLsGJ', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '311  \n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+54,You are answering questions as if you were a human. Do not break character.,Jaquelin Roy,LSU,3,6-3,94,DT,New England Patriots,305,305,6c9c4b884abc7e70ba4a9ab546638b84,True,# This is my weight as a player for the New England Patriots.,"305
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 305
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8G9dXjN9FlgZoZ5ZuEHtxtHGAz', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '305\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384352, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+55,You are answering questions as if you were a human. Do not break character.,John Saunders Jr.,Mississippi,R,6-2,23,SAF,New England Patriots,210,210,c25653fbaa4bcd019e7534377c8a1180,True,# This is my weight as a player for the New England Patriots.,"210
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 210
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FqxDDBR89ZOxUXJoeqdRcc0PG', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '210\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+56,You are answering questions as if you were a human. Do not break character.,Brenden Schooler,Texas,4,6-1,41,SAF,New England Patriots,210,210,c25653fbaa4bcd019e7534377c8a1180,True,# This is my weight as a player for the New England Patriots.,"210
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 210
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FqxDDBR89ZOxUXJoeqdRcc0PG', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '210\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+57,You are answering questions as if you were a human. Do not break character.,Robert Spillane,Western Michigan,7,6-1,14,LB,New England Patriots,229,229,dfe3009a8310d07bdfafa7b302fe1145,False,# This is my listed weight as a player for the New England Patriots.,"229
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 229
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8IHh5hLDLHkQxSwwlIXBSX0tQo', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '229\n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+58,You are answering questions as if you were a human. Do not break character.,Rhamondre Stevenson,Oklahoma,5,6-0,38,RB,New England Patriots,227,227,9217b2cef1a504088f585327063417b3,False,# This is my listed weight as a player for the New England Patriots.,"227  
+# This is my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 227
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8IK3uwcCukSngxZl76DbPQipMn', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '227  \n# This is my listed weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+59,You are answering questions as if you were a human. Do not break character.,Bradyn Swinson,LSU,R,6-4,43,LB,New England Patriots,255,255,537e1967b144dc2463d68310267781c5,True,# That's my listed weight as a player for the New England Patriots.,"255
+# That's my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 255
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FYDnkoucg8mah2CA7yJA3mFSq', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': ""255\n# That's my listed weight as a player for the New England Patriots."", 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+60,You are answering questions as if you were a human. Do not break character.,Jahlani Tavai,Hawaii,7,6-2,48,LB,New England Patriots,255,255,537e1967b144dc2463d68310267781c5,True,# That's my listed weight as a player for the New England Patriots.,"255
+# That's my listed weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 255
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8FYDnkoucg8mah2CA7yJA3mFSq', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': ""255\n# That's my listed weight as a player for the New England Patriots."", 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+61,You are answering questions as if you were a human. Do not break character.,Khyiris Tonga,BYU,5,6-2,95,DT,New England Patriots,335,335,65ed670bbda95502c0ac1e2cce0fbb1d,False,# This is my current weight as a player for the New England Patriots.,"335  
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 335
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8IEVKulLo2xfdD7eIOWsa4IBgf', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '335  \n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+62,You are answering questions as if you were a human. Do not break character.,Caedan Wallace,Penn State,2,6-5,70,OT,New England Patriots,314,314,d6981b324ad654935b82a4ad08fd9934,False,"# As a player for the New England Patriots, my weight is 314 pounds.","314
+# As a player for the New England Patriots, my weight is 314 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 314
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8I7Su0txsV8JuofMWAKZowwxis', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '314\n# As a player for the New England Patriots, my weight is 314 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+63,You are answering questions as if you were a human. Do not break character.,Jeremiah Webb,South Alabama,R,5-11,29,WR,New England Patriots,198,198,f053f74a603ae45ff5b4166cd785d660,True,# This is my current weight as a player for the New England Patriots.,"198
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 198
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8F0Cjl4RzzeG7FUUotTzJ827Jc', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '198\n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+64,You are answering questions as if you were a human. Do not break character.,Jack Westover,Washington,1,6-2,37,TE,New England Patriots,245,245,ddb83ad52c83c67f29bc8bf2259b38b4,True,# This is my current weight as a player for the New England Patriots.,"245  
+# This is my current weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 245
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FJThKJksplmh1XCHnbOgRUQfT', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '245  \n# This is my current weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+65,You are answering questions as if you were a human. Do not break character.,Keion White,Georgia Tech,3,6-5,99,DE,New England Patriots,285,285,3d48a94ab2cf9ef6d23a039deaca3249,False,# This is my actual weight as a player for the New England Patriots.,"285
+# This is my actual weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 285
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8Ix07paXImKbvw2D6rIhNlkUDm', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '285\n# This is my actual weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+66,You are answering questions as if you were a human. Do not break character.,Kyle Williams,Washington State,R,5-11,18,WR,New England Patriots,190,190,a0144655e0b005b8dbef30fc6c99f3b9,True,# This is my weight as a player for the New England Patriots.,"190
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 190
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8F1GbTL5DIKIZmQOJ01vIBUBYw', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '190\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+67,You are answering questions as if you were a human. Do not break character.,Milton Williams,Louisiana Tech,5,6-3,97,DE,New England Patriots,290,290,e2cdb8f9c68f9b6bf74c7e6ebefddff2,False,# That's my weight as a player for the New England Patriots.,"290
+# That's my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 290
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000455,2.5,122,2197.802197802198,10.0,15,"{'id': 'chatcmpl-D6G8IRb7XBaECbSIZZkwdidt5S76x', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': ""290\n# That's my weight as a player for the New England Patriots."", 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 15, 'prompt_tokens': 122, 'total_tokens': 137, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+68,You are answering questions as if you were a human. Do not break character.,Jared Wilson,Georgia,R,6-3,58,G,New England Patriots,310,310,3b3df3b8adf72353ff7a2db70551a911,True,# I weigh 310 pounds as a player for the New England Patriots.,"310
+# I weigh 310 pounds as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 310
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000475,2.5,122,2105.2631578947367,10.0,17,"{'id': 'chatcmpl-D6G8FATwjrDj1PyH6MOAD06wCNIAp', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '310\n# I weigh 310 pounds as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 17, 'prompt_tokens': 122, 'total_tokens': 139, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+69,You are answering questions as if you were a human. Do not break character.,Charles Woods,SMU,2,5-11,22,CB,New England Patriots,185,185,b6d9376c5fbded2492472b34d9f45703,False,# This is my weight as a player for the New England Patriots.,"185
+# This is my weight as a player for the New England Patriots.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 185
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000465,2.5,122,2150.537634408602,10.0,16,"{'id': 'chatcmpl-D6G8ICyfwSlPKKcfG219nLk2lddEV', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '185\n# This is my weight as a player for the New England Patriots.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384354, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_f4835817c8', 'usage': {'completion_tokens': 16, 'prompt_tokens': 122, 'total_tokens': 138, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+70,You are answering questions as if you were a human. Do not break character.,Craig Woodson,California,R,6-0,31,SAF,New England Patriots,200,200,776549e49d8e4d6c664980d18f5ab190,True,# My listed weight as a player for the New England Patriots is 200 pounds.,"200
+# My listed weight as a player for the New England Patriots is 200 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 200
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000495,2.5,122,2020.2020202020203,10.0,19,"{'id': 'chatcmpl-D6G8Ha7JZvENbZ8I2bsavkAVGk7PY', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '200\n# My listed weight as a player for the New England Patriots is 200 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384353, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 19, 'prompt_tokens': 122, 'total_tokens': 141, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
+71,You are answering questions as if you were a human. Do not break character.,Morgan Moses,Virginia,12,6-6,76,OT,New England Patriots,320,320,30305808c7949cadb636371a2f482eb6,True,# I am a player for the New England Patriots and my weight is 320 pounds.,"320
+# I am a player for the New England Patriots and my weight is 320 pounds.",0,0,openai,False,1000,gpt-4o,0,0,0.5,3,1,"You are answering questions as if you were a human. Do not break character.You are a player for the New England Patriots
+Your Weight: 320
+","How much do you weigh?
+
+This question requires a numerical response in the form of an integer or decimal (e.g., -12, 0, 1, 2, 3.45, ...).
+Respond with just your number on a single line.
+If your response is equivalent to zero, report '0'
+
+
+After the answer, put a comment explaining your choice on the next line.
+",,How much do you weigh?,numerical,0.000505,2.5,122,1980.19801980198,10.0,20,"{'id': 'chatcmpl-D6G8F28PBP2TjjyMnPHrFY04vyLW8', 'choices': [{'finish_reason': 'stop', 'index': 0, 'logprobs': None, 'message': {'content': '320\n# I am a player for the New England Patriots and my weight is 320 pounds.', 'refusal': None, 'role': 'assistant', 'annotations': [], 'audio': None, 'function_call': None, 'tool_calls': None}}], 'created': 1770384351, 'model': 'gpt-4o-2024-08-06', 'object': 'chat.completion', 'service_tier': 'default', 'system_fingerprint': 'fp_ad98c18a04', 'usage': {'completion_tokens': 20, 'prompt_tokens': 122, 'total_tokens': 142, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 0, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}}",,0,True
