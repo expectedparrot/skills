@@ -134,6 +134,18 @@ print(f"Agent columns: {agent_cols}")
 # Identify scenario columns (scenario.*)
 scenario_cols = [c for c in df.columns if c.startswith('scenario.')]
 print(f"Scenario columns: {scenario_cols}")
+
+# Identify question text columns (question_text.*)
+question_text_cols = [c for c in df.columns if c.startswith('question_text.')]
+print(f"Question text columns: {question_text_cols}")
+
+# Identify question option columns (question_options.*)
+question_options_cols = [c for c in df.columns if c.startswith('question_options.')]
+print(f"Question options columns: {question_options_cols}")
+
+# Identify question type columns (question_type.*)
+question_type_cols = [c for c in df.columns if c.startswith('question_type.')]
+print(f"Question type columns: {question_type_cols}")
 ```
 
 ### 6. Generate Analysis Report
@@ -145,8 +157,51 @@ Create a comprehensive `report.md` with:
 ```markdown
 # Results Analysis Report
 
-## Survey Overview
-[Describe survey structure, questions, and flow - reference survey.md for details]
+## Study Design
+
+### Questions
+
+[For EACH question in the survey, show:]
+
+#### Q1: [question_name] ([question_type])
+
+**Template:** [The raw question template text from question_text.* column]
+
+**Options:** [The options from question_options.* column, if applicable]
+
+**Realized versions:**
+
+[If the question uses scenario variables (Jinja2 templates like {{ var }}), show a table
+of ALL unique realized question texts across scenario conditions. Group by scenario
+variables to show what each condition looked like.]
+
+| Scenario Condition | Realized Question Text |
+|--------------------|----------------------|
+| [condition 1]      | [full realized text] |
+| [condition 2]      | [full realized text] |
+...
+
+[Repeat for each question]
+
+### Scenario Variables
+
+[Show ALL scenario variables and their unique values]
+
+| Variable | Unique Values |
+|----------|--------------|
+| scenario.domain | health_insurance, software_platform, ... |
+| scenario.framing | neutral, status_quo |
+...
+
+### Scenario Matrix
+
+[Show the full crossing of scenario variables as a table, so the reader can see
+every unique experimental condition. Include the count of observations per cell.]
+
+### Agents / Models
+
+[Show the models or agents used, their configuration (temperature, etc.),
+and how many responses each produced]
 
 ## Data Summary
 - Number of responses: N
@@ -156,7 +211,6 @@ Create a comprehensive `report.md` with:
 ## Detailed Results
 
 ### Q1: [Question Name]
-[Question text and type]
 [Response distribution table]
 ![Question 1 visualization](q1_distribution.png)
 [Interpretation of results]
@@ -178,6 +232,51 @@ Create a comprehensive `report.md` with:
 | [survey.mermaid](survey.mermaid) | Survey flow diagram |
 | [results.csv](results.csv) | Raw results data |
 | [report.html](report.html) | This report (HTML) |
+```
+
+#### Generating the Study Design Section
+
+The Study Design section is critical — it should make the report **self-contained** so a reader understands exactly what was asked without needing to open separate files.
+
+**For each question**, extract the realized text from the data:
+
+```python
+# Get unique realized question texts per scenario condition
+for qt_col in question_text_cols:
+    q_name = qt_col.replace('question_text.', '').replace('_question_text', '')
+    template = df[qt_col].iloc[0]  # Template text (may have {{ var }} syntax)
+
+    # Check if question uses scenario variables by looking at prompt columns
+    # The actual realized text (with scenarios filled in) is in the prompt.* columns
+    prompt_col = f'prompt.{q_name}_user_prompt'
+    if prompt_col in df.columns:
+        # Extract unique realized prompts grouped by scenario conditions
+        if scenario_cols:
+            # Group by scenario variables to show each condition
+            groups = df.groupby([c for c in scenario_cols if df[c].nunique() > 1])
+            for name, group in groups:
+                realized_text = group[prompt_col].iloc[0]
+                # Include in report table
+```
+
+**For scenario variables**, enumerate all unique values:
+
+```python
+for col in scenario_cols:
+    unique_vals = df[col].dropna().unique()
+    # Show variable name (without 'scenario.' prefix) and all its values
+```
+
+**For the scenario matrix**, show the full experimental design:
+
+```python
+# Cross-tabulate scenario variables to show the design
+if len(scenario_cols) >= 2:
+    # Pick the most meaningful scenario columns (skip index/id columns)
+    meaningful_scenario_cols = [c for c in scenario_cols
+                                 if not c.endswith('_index') and not c.endswith('_id')]
+    # Show unique combinations and observation counts
+    design = df.groupby(meaningful_scenario_cols).size().reset_index(name='n_observations')
 ```
 
 **IMPORTANT:** When listing files in the report, always use relative hyperlinks (e.g., `[survey.md](survey.md)`) so users can click through to the files.
@@ -349,14 +448,112 @@ if 'agent.agent_name' in df.columns:
     agent_names = df['agent.agent_name'].dropna().unique()
     has_meaningful_agents = len(agent_names) > 0 and not all(is_uuid(str(name)) for name in agent_names)
 
+# === GENERATE STUDY DESIGN SECTION ===
+# Identify column types for study design
+question_text_cols = [c for c in df.columns if c.startswith('question_text.')]
+question_options_cols = [c for c in df.columns if c.startswith('question_options.')]
+question_type_cols = [c for c in df.columns if c.startswith('question_type.')]
+prompt_cols = [c for c in df.columns if c.startswith('prompt.') and c.endswith('_user_prompt')]
+model_cols = [c for c in df.columns if c.startswith('model.')]
+
+study_design = ""
+
+# --- Questions section ---
+study_design += "## Study Design\n\n### Questions\n\n"
+
+for qt_col in question_text_cols:
+    q_name = qt_col.replace('question_text.', '').replace('_question_text', '')
+    template = str(df[qt_col].iloc[0])
+
+    # Get question type
+    qt_type_col = f'question_type.{q_name}_question_type'
+    q_type = str(df[qt_type_col].iloc[0]) if qt_type_col in df.columns else 'unknown'
+
+    # Get question options
+    qo_col = f'question_options.{q_name}_question_options'
+    q_options = str(df[qo_col].iloc[0]) if qo_col in df.columns and df[qo_col].notna().any() else None
+
+    study_design += f"#### {q_name} ({q_type})\n\n"
+    study_design += f"**Template:** {template}\n\n"
+    if q_options and q_options != 'nan':
+        study_design += f"**Options:** {q_options}\n\n"
+
+    # Show realized versions if scenarios exist
+    # Use the prompt column which has the fully realized text
+    prompt_col = f'prompt.{q_name}_user_prompt'
+    if prompt_col in df.columns and scenario_cols:
+        meaningful_scenario_cols = [c for c in scenario_cols
+                                     if not c.endswith('_index') and df[c].nunique() > 1]
+        if meaningful_scenario_cols:
+            # Get unique realized prompts per scenario combination
+            unique_prompts = df.groupby(meaningful_scenario_cols)[prompt_col].first().reset_index()
+            if len(unique_prompts) > 1:  # Only show if there are actual variations
+                study_design += "**Realized versions by scenario:**\n\n"
+                study_design += "| " + " | ".join(c.replace('scenario.', '') for c in meaningful_scenario_cols) + " | Question Text |\n"
+                study_design += "| " + " | ".join("---" for _ in meaningful_scenario_cols) + " | --- |\n"
+                for _, row in unique_prompts.iterrows():
+                    conditions = " | ".join(str(row[c]) for c in meaningful_scenario_cols)
+                    # Truncate very long prompts for the table; show key differences
+                    prompt_text = str(row[prompt_col]).replace('\n', ' ').replace('|', '\\|')
+                    if len(prompt_text) > 200:
+                        prompt_text = prompt_text[:200] + "..."
+                    study_design += f"| {conditions} | {prompt_text} |\n"
+                study_design += "\n"
+
+    study_design += "\n"
+
+# --- Scenario Variables section ---
+if scenario_cols:
+    study_design += "### Scenario Variables\n\n"
+    study_design += "| Variable | # Unique | Values |\n"
+    study_design += "|----------|----------|--------|\n"
+    for col in scenario_cols:
+        if not col.endswith('_index'):
+            unique_vals = df[col].dropna().unique()
+            vals_str = ", ".join(str(v) for v in sorted(unique_vals, key=str))
+            if len(vals_str) > 150:
+                vals_str = vals_str[:150] + "..."
+            study_design += f"| {col.replace('scenario.', '')} | {len(unique_vals)} | {vals_str} |\n"
+    study_design += "\n"
+
+    # --- Scenario Matrix ---
+    meaningful_scenario_cols = [c for c in scenario_cols
+                                 if not c.endswith('_index') and not c.endswith('_id') and df[c].nunique() > 1]
+    if len(meaningful_scenario_cols) >= 2:
+        study_design += "### Scenario Matrix\n\n"
+        design_matrix = df.groupby(meaningful_scenario_cols).size().reset_index(name='n_observations')
+        study_design += design_matrix.to_markdown(index=False) + "\n\n"
+
+# --- Agents / Models section ---
+study_design += "### Agents / Models\n\n"
+if 'model.model' in df.columns:
+    model_info = df.groupby('model.model').size().reset_index(name='n_responses')
+    study_design += "| Model | Responses |\n"
+    study_design += "|-------|-----------|\n"
+    for _, row in model_info.iterrows():
+        study_design += f"| {row['model.model']} | {row['n_responses']} |\n"
+    study_design += "\n"
+    # Show model config
+    config_cols = [c for c in model_cols if c not in ['model.model', 'model.model_index'] and df[c].nunique() == 1]
+    if config_cols:
+        study_design += "**Model configuration:** "
+        configs = [f"{c.replace('model.', '')}={df[c].iloc[0]}" for c in config_cols]
+        study_design += ", ".join(configs) + "\n\n"
+
+if has_meaningful_agents:
+    agent_info = df.groupby('agent.agent_name').size().reset_index(name='n_responses')
+    study_design += "| Agent | Responses |\n"
+    study_design += "|-------|-----------|\n"
+    for _, row in agent_info.iterrows():
+        study_design += f"| {row['agent.agent_name']} | {row['n_responses']} |\n"
+    study_design += "\n"
+
 # === GENERATE REPORT ===
 report = f"""# Results Analysis Report
 
 Generated: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
 
-## Survey Overview
-
-See `survey.md` for the full survey documentation and `survey.mermaid` for the flow diagram.
+{study_design}
 
 ## Data Summary
 

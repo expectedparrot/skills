@@ -1,14 +1,14 @@
 ---
 name: design-experiment
 description: Design a detailed experimental plan from a research question - includes literature review, randomization plan, survey design, power analysis, and sample size recommendation
-allowed-tools: Read, Write, Glob, Grep, WebSearch, WebFetch, AskUserQuestion, Bash(python:*)
+allowed-tools: Read, Write, Glob, Grep, WebSearch, WebFetch, AskUserQuestion, Bash(python3:*)
 user-invocable: true
 arguments: research_question
 ---
 
 # Design Experiment
 
-Takes a research question and produces a comprehensive experimental design document (`experiment_design.md`) that specifies how to answer the question using a survey experiment. The design includes treatment conditions, randomization, outcome measures, power analysis, and sample size recommendations.
+Takes a research question and produces a comprehensive experimental design document (`experiment_design.md`) inside a dedicated project directory. The design includes treatment conditions, randomization, outcome measures, power analysis, and sample size recommendations.
 
 ## Usage
 
@@ -20,29 +20,34 @@ Takes a research question and produces a comprehensive experimental design docum
 
 ## Workflow
 
-### 0. Check for Existing Design
+### 0. Create Project Directory
 
-Before starting, check if `experiment_design.md` already exists in the current working directory.
+Generate a short, descriptive directory name from the research question:
 
-```python
-import os
-exists = os.path.exists("experiment_design.md")
+1. **Slugify** the research question into a directory name: lowercase, remove punctuation, replace spaces with hyphens, truncate to ~50 characters at a word boundary. Prefix with the current date as `YYYY-MM-DD_`. Example: `2026-02-08_llm-prospect-theory-lottery-choices`
+
+2. **Create** the directory using the helper script bundled with this skill:
+```bash
+python3 .claude/skills/design-experiment/helpers.py setup-dir "<research_question>"
 ```
+This prints two lines: the directory name (e.g. `2026-02-08_do-llms-exhibit-status-quo-bias`) and either `NEW` or `EXISTS`.
 
-If it exists, use AskUserQuestion:
+3. **Check** if `experiment_design.md` already exists inside that directory. If it does, use AskUserQuestion:
 
 ```
-Question: "An experiment_design.md file already exists. What would you like to do?"
+Question: "A design already exists at <dir_name>/experiment_design.md. What would you like to do?"
 Header: "Existing file"
 Options:
-  1. "Start fresh" - "Archive the existing file and create a new design from scratch"
+  1. "Start fresh" - "Overwrite the existing design with a new one"
   2. "Modify existing" - "Read the current design and revise it based on your new input"
   3. "Cancel" - "Keep the existing file unchanged"
 ```
 
-- **Start fresh**: Rename the old file to `experiment_design_backup_<timestamp>.md`, then proceed with the full workflow below.
+- **Start fresh**: Proceed with the full workflow below, overwriting the file.
 - **Modify existing**: Read the existing file, understand the current design, then ask the user what they want to change. Apply targeted edits and re-run any affected sections (e.g., update power analysis if sample size changes).
 - **Cancel**: Stop and inform the user.
+
+All output files for this experiment are written into `<dir_name>/`.
 
 ### 1. Parse the Research Question
 
@@ -142,50 +147,20 @@ Specify the order of:
 
 ### 4. Power Analysis and Sample Size
 
-Perform a power analysis using Python. Use the effect sizes from the literature review, or reasonable defaults if no literature review was conducted.
+Run the power analysis using the helper script bundled with this skill. Use the effect sizes from the literature review, or reasonable defaults if no literature review was conducted.
 
-```python
-import math
+```bash
+# Two independent groups (e.g., treatment vs. control):
+python3 .claude/skills/design-experiment/helpers.py power --test two-means --effect-size 0.2 0.5 0.8 --power 0.80 0.90 --cells 2
 
-def power_analysis_two_proportions(p1, p2, alpha=0.05, power=0.80):
-    """Sample size per group for comparing two proportions (two-sided z-test)."""
-    from scipy.stats import norm
-    z_alpha = norm.ppf(1 - alpha / 2)
-    z_beta = norm.ppf(power)
-    p_bar = (p1 + p2) / 2
-    n = ((z_alpha * math.sqrt(2 * p_bar * (1 - p_bar)) +
-          z_beta * math.sqrt(p1 * (1 - p1) + p2 * (1 - p2))) / (p1 - p2)) ** 2
-    return math.ceil(n)
+# Two proportions:
+python3 .claude/skills/design-experiment/helpers.py power --test two-proportions --effect-size 0.3 0.5 --power 0.80 0.90
 
-def power_analysis_two_means(effect_size_d, alpha=0.05, power=0.80):
-    """Sample size per group for comparing two means (two-sided t-test).
-    effect_size_d: Cohen's d (small=0.2, medium=0.5, large=0.8)
-    """
-    from scipy.stats import norm
-    z_alpha = norm.ppf(1 - alpha / 2)
-    z_beta = norm.ppf(power)
-    n = ((z_alpha + z_beta) / effect_size_d) ** 2
-    return math.ceil(n)
-
-def power_analysis_anova(effect_size_f, k_groups, alpha=0.05, power=0.80):
-    """Total sample size for one-way ANOVA.
-    effect_size_f: Cohen's f (small=0.10, medium=0.25, large=0.40)
-    k_groups: number of groups
-    """
-    from scipy.stats import norm
-    z_alpha = norm.ppf(1 - alpha / 2)
-    z_beta = norm.ppf(power)
-    n_per_group = ((z_alpha + z_beta) / effect_size_f) ** 2
-    # Adjust for number of groups (approximate)
-    n_per_group = math.ceil(n_per_group * (1 + (k_groups - 1) * 0.1))
-    return n_per_group * k_groups, n_per_group
+# Multiple groups (ANOVA):
+python3 .claude/skills/design-experiment/helpers.py power --test anova --effect-size 0.10 0.25 0.40 --power 0.80 0.90 --cells 3
 ```
 
-Run the appropriate power calculation based on the design:
-
-- **Two independent groups** (e.g., treatment vs. control): Use `power_analysis_two_means` or `power_analysis_two_proportions`
-- **Multiple groups** (e.g., 3+ conditions): Use `power_analysis_anova`
-- **Factorial designs**: Calculate for the smallest meaningful comparison
+The script outputs a markdown table of sample size requirements. Choose the appropriate test and effect sizes for the design.
 
 Provide sample size recommendations at three power levels:
 | Power | Effect Size | N per cell | Total N |
@@ -201,7 +176,7 @@ If no effect size estimate is available from the literature, present a range:
 
 ### 5. Write the Design Document
 
-Write the complete experiment design to `experiment_design.md` using the Write tool. Follow this structure:
+Write the complete experiment design to `<dir_name>/experiment_design.md` using the Write tool. Follow this structure:
 
 ```markdown
 # Experiment Design: [Short Title]
@@ -357,9 +332,9 @@ results = survey.by(scenarios).by(agents).run()
 
 ### 6. Present the Design
 
-After writing `experiment_design.md`, inform the user:
+After writing `<dir_name>/experiment_design.md`, inform the user:
 
-1. Confirm the file was written and its location
+1. Confirm the file was written and its full path (including directory)
 2. Provide a brief summary of the key design choices:
    - Number of conditions
    - Primary outcome measure
@@ -369,7 +344,7 @@ After writing `experiment_design.md`, inform the user:
 Use AskUserQuestion:
 
 ```
-Question: "The experiment design has been saved to experiment_design.md. Would you like to:"
+Question: "The experiment design has been saved to <dir_name>/experiment_design.md. Would you like to:"
 Header: "Next steps"
 Options:
   1. "Looks good!" - "Keep the design as-is"
@@ -405,14 +380,16 @@ When designing experiments, follow these principles:
 
 ## Output
 
-The skill produces a single file:
+The skill creates a project directory and produces a design document inside it:
 
-| File | Description |
+| Path | Description |
 |------|-------------|
-| `experiment_design.md` | Complete experimental design document with all sections above |
+| `<dir_name>/` | Project directory named `YYYY-MM-DD_<slugified-question>` |
+| `<dir_name>/experiment_design.md` | Complete experimental design document with all sections above |
 
 The document is designed to be:
 - **Self-contained**: All design decisions and justifications in one place
 - **Actionable**: Specific enough to implement directly (or feed into `/create-study`)
 - **Reproducible**: Power analysis is documented with all assumptions
 - **Living document**: Can be modified by re-running the skill with "Modify existing" option
+- **Organized**: Each experiment gets its own directory, keeping the workspace clean

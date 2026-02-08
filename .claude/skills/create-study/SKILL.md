@@ -47,17 +47,13 @@ If the user chooses to write to a file:
 
 ### 3. Reference Other Skills
 
-Read these skills for detailed implementation guidance:
+Read the consolidated reference skill for detailed implementation guidance:
 
 | Skill | When to Read |
 |-------|--------------|
-| **edsl-question-types** | Choosing appropriate question types |
-| **edsl-templating** | Using scenarios, agents, piping |
-| **edsl-survey-rules** | Adding skip/navigation logic |
-| **edsl-survey-memory** | Configuring memory modes |
-| **edsl-create-survey** | Basic survey construction |
+| **edsl-survey-reference** | Question types, templating, rules, memory, helpers, visualization |
 
-Use the Skill tool to invoke these skills, or Read the SKILL.md files from `.claude/skills/<skill-name>/SKILL.md`.
+Use the Skill tool to invoke `edsl-survey-reference`, or Read the SKILL.md file from `.claude/skills/edsl-survey-reference/SKILL.md`.
 
 ### 4. Design the Survey Structure
 
